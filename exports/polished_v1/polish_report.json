@@ -1,0 +1,88 @@
+{
+  "source_dir": "C:\\Naabhi_Exports",
+  "output_dir": "C:\\Users\\pc\\OneDrive\\Desktop\\roblox soul leveling\\exports\\polished_v1",
+  "palette_path": "C:\\Users\\pc\\OneDrive\\Desktop\\roblox soul leveling\\exports\\polished_v1\\Master_Anime_Palette.png",
+  "palette_size": [
+    512,
+    512
+  ],
+  "assets": [
+    {
+      "name": "Egg_DivineEgg",
+      "category": "Eggs",
+      "tris_before": 9594,
+      "tris_after_phase1": 4500,
+      "tris_with_outline": 9000,
+      "decimated": true,
+      "scale_factor": 0.2903,
+      "fbx_path": "C:\\Users\\pc\\OneDrive\\Desktop\\roblox soul leveling\\exports\\polished_v1\\Egg_DivineEgg.fbx",
+      "fbx_bytes": 601468
+    },
+    {
+      "name": "Egg_VoidPrimalEgg",
+      "category": "Eggs",
+      "tris_before": 9600,
+      "tris_after_phase1": 4500,
+      "tris_with_outline": 9000,
+      "decimated": true,
+      "scale_factor": 0.2903,
+      "fbx_path": "C:\\Users\\pc\\OneDrive\\Desktop\\roblox soul leveling\\exports\\polished_v1\\Egg_VoidPrimalEgg.fbx",
+      "fbx_bytes": 597708
+    },
+    {
+      "name": "Pet_CelestialFrostSeraph",
+      "category": "Pets",
+      "tris_before": 10334,
+      "tris_after_phase1": 4500,
+      "tris_with_outline": 9000,
+      "decimated": true,
+      "scale_factor": 0.5142,
+      "fbx_path": "C:\\Users\\pc\\OneDrive\\Desktop\\roblox soul leveling\\exports\\polished_v1\\Pet_CelestialFrostSeraph.fbx",
+      "fbx_bytes": 601916
+    },
+    {
+      "name": "Pet_InfernalTriDragon",
+      "category": "Pets",
+      "tris_before": 10354,
+      "tris_after_phase1": 4500,
+      "tris_with_outline": 9000,
+      "decimated": true,
+      "scale_factor": 0.5378,
+      "fbx_path": "C:\\Users\\pc\\OneDrive\\Desktop\\roblox soul leveling\\exports\\polished_v1\\Pet_InfernalTriDragon.fbx",
+      "fbx_bytes": 602364
+    },
+    {
+      "name": "Pet_SylvanSpiritHydra",
+      "category": "Pets",
+      "tris_before": 5786,
+      "tris_after_phase1": 4500,
+      "tris_with_outline": 9000,
+      "decimated": true,
+      "scale_factor": 0.6853,
+      "fbx_path": "C:\\Users\\pc\\OneDrive\\Desktop\\roblox soul leveling\\exports\\polished_v1\\Pet_SylvanSpiritHydra.fbx",
+      "fbx_bytes": 600012
+    },
+    {
+      "name": "Pet_VoidKrakenSovereign",
+      "category": "Pets",
+      "tris_before": 8560,
+      "tris_after_phase1": 4500,
+      "tris_with_outline": 9000,
+      "decimated": true,
+      "scale_factor": 0.5453,
+      "fbx_path": "C:\\Users\\pc\\OneDrive\\Desktop\\roblox soul leveling\\exports\\polished_v1\\Pet_VoidKrakenSovereign.fbx",
+      "fbx_bytes": 601292
+    },
+    {
+      "name": "Weapon_StarterIronBlade",
+      "category": "Weapons",
+      "tris_before": 1546,
+      "tris_after_phase1": 1546,
+      "tris_with_outline": 3092,
+      "decimated": false,
+      "scale_factor": 0.45,
+      "fbx_path": "C:\\Users\\pc\\OneDrive\\Desktop\\roblox soul leveling\\exports\\polished_v1\\Weapon_StarterIronBlade.fbx",
+      "fbx_bytes": 221932
+    }
+  ]
+}
